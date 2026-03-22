@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# IDE / editor
+.vscode/
+.idea/
+.codemie/
+
+# Logs
+*.log
+core-logs/
+core-data/
+
+# Runtime data
+*.pid
